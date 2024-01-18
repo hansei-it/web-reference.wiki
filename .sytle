@@ -1,0 +1,24 @@
+pre {
+  background-color: #f4f4f4;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  position: relative;
+}
+
+code {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+}
+
+pre code::before {
+  content: counter(line-numbering);
+  counter-increment: line-numbering;
+  position: absolute;
+  left: -2em;
+  text-align: right;
+  width: 2em;
+  color: #999;
+  border-right: 1px solid #ddd;
+  padding-right: 0.5em;
+}
